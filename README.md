@@ -1,2 +1,3 @@
-# Practice1
+ # Practice1
 FIrst made repo!!
+Author: Nidhi
